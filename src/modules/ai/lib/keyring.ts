@@ -18,6 +18,8 @@ export const EMPTY_PROVIDER_KEYS: ProviderKeys = {
   groq: null,
   deepseek: null,
   lmstudio: null,
+  ollama: null,
+  zai: null,
 };
 
 export async function getKey(provider: ProviderId): Promise<string | null> {
